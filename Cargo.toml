@@ -8,4 +8,7 @@ repository = "https://github.com/SuperInstance/transfer-entropy"
 keywords = ["transfer-entropy", "information-theory", "time-series", "causality", "math"]
 categories = ["mathematics", "algorithms", "science"]
 
+homepage = "https://github.com/SuperInstance/transfer-entropy"
+documentation = "https://docs.rs/transfer-entropy"
+readme = "README.md"
 [dependencies]
